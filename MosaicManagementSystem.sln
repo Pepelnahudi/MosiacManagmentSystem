@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MosaicManagementSystem", "MosaicManagementSystem\MosaicManagementSystem.csproj", "{85C3A03F-E7CA-4E3F-8EBE-D8252C97018D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Moziaka.tests", "Moziaka.tests\Moziaka.tests.csproj", "{AB6D303A-D668-4290-97F6-23D65A33B736}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{85C3A03F-E7CA-4E3F-8EBE-D8252C97018D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{85C3A03F-E7CA-4E3F-8EBE-D8252C97018D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{85C3A03F-E7CA-4E3F-8EBE-D8252C97018D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{85C3A03F-E7CA-4E3F-8EBE-D8252C97018D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB6D303A-D668-4290-97F6-23D65A33B736}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB6D303A-D668-4290-97F6-23D65A33B736}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB6D303A-D668-4290-97F6-23D65A33B736}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB6D303A-D668-4290-97F6-23D65A33B736}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EE587F1F-9ED3-4714-B610-C7E1590E2C3E}
+	EndGlobalSection
+EndGlobal
